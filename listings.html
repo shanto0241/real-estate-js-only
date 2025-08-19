@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties | RealEstatePro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">RealEstatePro</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html" class="active">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" title="Toggle light/dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <main class="main-content listings-page">
+    <aside class="filter-sidebar">
+      <h3>Filter Properties</h3>
+      <form id="filterForm">
+        <label>Price Range</label>
+        <input type="number" id="minPrice" placeholder="Min" min="0">
+        <input type="number" id="maxPrice" placeholder="Max" min="0">
+        <label>Location</label>
+        <input type="text" id="filterLocation" placeholder="City or ZIP">
+        <label>Type</label>
+        <select id="filterType">
+          <option value="">Any</option>
+          <option value="House">House</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Condo">Condo</option>
+        </select>
+        <button type="submit" class="btn-primary">Apply Filters</button>
+      </form>
+    </aside>
+    <section class="property-listings">
+      <h2>All Properties</h2>
+      <div class="property-cards" id="listingCards"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <span>&copy; 2024 RealEstatePro. All rights reserved.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
